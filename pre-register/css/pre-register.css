@@ -462,7 +462,7 @@ img {
   position: absolute;
   top: 123px;
   left: 70px;
-  background: url(../images/prereg/reward_title.gif) center / contain no-repeat;
+  background: url(../images/prereg/reward_title.gif?v=20261130) center / contain no-repeat;
   width: 160px;
   height: 80px;
 }

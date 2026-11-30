@@ -15,7 +15,7 @@
   height: auto;
 }
 .floating-banner:hover {
-  transform: translateY(-4px);
+  transform: translateY(-4px) scale(1.03);
   filter: brightness(1.08) drop-shadow(0 6px 14px rgba(0, 0, 0, 0.35));
 }
 @media (max-width: 767px) {

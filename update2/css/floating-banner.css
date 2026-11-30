@@ -1,0 +1,29 @@
+/* Floating banner to the other SHINING update page
+   (same size and spot as the live Devil's Whisper → Path of Choice banner) */
+.floating-banner {
+  position: fixed;
+  top: 300px;
+  right: 20px;
+  z-index: 799;
+  display: block;
+  width: 196px;
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+.floating-banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.floating-banner:hover {
+  transform: translateY(-4px);
+  filter: brightness(1.08) drop-shadow(0 6px 14px rgba(0, 0, 0, 0.35));
+}
+@media (max-width: 767px) {
+  /* mobile view renders at a 720px layout width and is scaled down to the phone */
+  .floating-banner {
+    top: auto;
+    right: 16px;
+    bottom: 150px;
+    width: 150px;
+  }
+}

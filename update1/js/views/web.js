@@ -59,7 +59,7 @@
         <h2 class="w-scenario-title text-hidden floating" v-animation:slide-bottom="{once:false,delay:250,distance:100}">SCENARIO</h2>
         <div class="w-scenario floating" v-animation:slide-flip-top="{once:false,delay:350,distance:100,angle:-90,duration:1e3}">
           <p class="w-scenario-desc" v-animation="animationConfig()">
-            Having received the first oracle from the Celestial God, the Adventurer sets out with Hilda to find the scattered Fragments of Clues.<br />
+            Having received the first oracle from the Celestial God,<br />the Adventurer sets out with Hilda to find the scattered Fragments of Clues.<br />
             Arriving in Linford, the City of Angels, the Adventurer uncovers the tragedy and truth of what happened there,<br />
             and comes face to face with "Despair," who has been busily preparing for a long-awaited day in the place of ruin.<br />
             With no way left to turn back,<br />

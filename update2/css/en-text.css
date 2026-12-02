@@ -105,12 +105,16 @@ body {
 
 /* ----- scenario ----- */
 #w-scenario .w-scenario {
-  padding: 100px 130px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 60px 150px;
 }
 #w-scenario p.w-scenario-desc {
-  margin-bottom: 26px;
-  font-size: 19px;
-  line-height: 28px;
+  margin-bottom: 30px;
+  font-size: 23px;
+  line-height: 35px;
   font-family: pretendard, sans-serif;
   letter-spacing: -0.2px;
 }
@@ -490,4 +494,7 @@ body {
   background: linear-gradient(rgba(5,2,80,0.302), rgba(5,2,80,0.302), rgba(5,2,80,0.302), rgba(5,2,80,0.302), rgba(5,2,80,0.302));
   width: 540px;
   height: 74px;
+}
+#w-scenario p.w-scenario-desc:last-child {
+  margin-bottom: 0;
 }

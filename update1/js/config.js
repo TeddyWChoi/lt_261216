@@ -12,8 +12,8 @@
     },
     page: {
       path: "2026/2q-update1",
-      title: "From the Soul",
-      description: "Update",
+      title: "SHINING - From the Soul",
+      description: "SHINING Update Part 1 - From the Soul",
     },
   };
 

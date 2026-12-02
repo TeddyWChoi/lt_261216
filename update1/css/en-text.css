@@ -297,3 +297,12 @@ h2.w-system-title .en-label {
   width: 284px;
   height: 100px;
 }
+
+/* ----- maps 3 / 4: pull the last right-hand paragraph up under the one above
+   (the Korean layout left a tall gap; with the longer English text it fell below short screens) ----- */
+.w-map-slide.w-map-map-3 p:nth-of-type(4) {
+  top: 843px;
+}
+.w-map-slide.w-map-map-4 p:nth-of-type(4) {
+  top: 810px;
+}

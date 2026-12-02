@@ -13,7 +13,7 @@
     page: {
       path: "2026/2q-update2",
       title: "SHINING - On Stage",
-      description: "20th Anniversary Summer Update, Part 2",
+      description: "SHINING Update Part 2 - New Class Idol Takes the Stage",
     },
   };
 

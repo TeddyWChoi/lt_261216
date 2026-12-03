@@ -498,3 +498,13 @@ body {
 #w-scenario p.w-scenario-desc:last-child {
   margin-bottom: 0;
 }
+
+/* ----- mobile: larger copy (the 720px layout is shown at about half size on phones) ----- */
+#m-scenario p.m-scenario-desc { margin-bottom: 26px; font-size: 25px; line-height: 37px; }
+.m-idol-desc { font-size: 25px; line-height: 37px; }
+[class*="m-battle-content"] .en-p { padding-left: 16px; font-size: 25px; line-height: 36px; text-indent: -16px; }
+[class*="m-battle-content"] .en-badge { font-size: 21px; line-height: 36px; }
+.m-style-content-3 .en-lead { font-size: 25px; line-height: 36px; }
+.m-style-content-3 .en-p { font-size: 24px; line-height: 36px; }
+.m-style-content-3 .en-note { font-size: 21px; line-height: 30px; }
+#m-scenario .m-scenario { padding: 118px 40px 60px; }

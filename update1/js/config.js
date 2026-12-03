@@ -21,7 +21,7 @@
     // Header home icon
     home: "https://latale.papayaplay.com/",
     // Patch note button in the System section
-    patchNote: "https://www.latale.com/news/notice/view/3705?category=3&page=1",
+    patchNote: "https://latale.papayaplay.com/latale.do?tp=news.view&postid=6605",
   };
 
   global.screenConfig = { SCREEN_WEB: "base", SCREEN_MOBILE: "mobile" };

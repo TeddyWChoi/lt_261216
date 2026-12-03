@@ -20,6 +20,8 @@
   global.linkConfig = {
     // Header home icon
     home: "https://latale.papayaplay.com/",
+    // Patch note button at the end of the Style Room section
+    patchNote: "https://latale.papayaplay.com/latale.do?tp=news.view&postid=6606",
   };
 
   global.screenConfig = { SCREEN_WEB: "base", SCREEN_MOBILE: "mobile" };

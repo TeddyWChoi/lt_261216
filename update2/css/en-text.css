@@ -508,3 +508,50 @@ body {
 .m-style-content-3 .en-p { font-size: 24px; line-height: 36px; }
 .m-style-content-3 .en-note { font-size: 21px; line-height: 30px; }
 #m-scenario .m-scenario { padding: 118px 40px 60px; }
+
+/* ----- patch note button (end of Style Room) ----- */
+.w-style-patch-note,
+.m-style-patch-note {
+  display: flex;
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  left: 50%;
+  translate: -50% 0;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  border-radius: 999px;
+  background: linear-gradient(90deg, #b06bff 0%, #7a4dff 55%, #4f6bff 100%);
+  box-shadow: 0 0 0 3px rgba(122, 77, 255, 0.35), 0 0 22px rgba(160, 110, 255, 0.75), inset 0 2px 0 rgba(255, 255, 255, 0.35);
+  color: #fff;
+  font-weight: 700;
+  font-family: pretendard, sans-serif;
+  letter-spacing: -0.5px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: filter 0.2s, transform 0.2s;
+}
+.w-style-patch-note::before,
+.w-style-patch-note::after,
+.m-style-patch-note::before,
+.m-style-patch-note::after {
+  margin: 0 14px;
+  color: #c8f6ff;
+  content: "✦";
+  font-size: 0.6em;
+}
+.w-style-patch-note:hover {
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+}
+.w-style-patch-note {
+  top: 1420px;
+  width: 388px;
+  height: 80px;
+  font-size: 26px;
+}
+.m-style-patch-note {
+  top: 1450px;
+  width: 400px;
+  height: 84px;
+  font-size: 28px;
+}

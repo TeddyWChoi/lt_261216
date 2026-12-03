@@ -174,6 +174,9 @@
   /* =============================== STYLE =============================== */
   Vue.component("WebStyle", {
     name: "WebStyle",
+    data: function () {
+      return { patchNoteUrl: global.linkConfig.patchNote };
+    },
     created: function () {
       this.animationDelayCounter = Util.stepCounter(ANIMATION_DELAY, ANIMATION_DELAY);
     },
@@ -188,6 +191,7 @@
         <div class="w-style-title en" v-animation="animationConfig()"><span class="en-label">Style Room</span></div>
         <div class="w-style-content-1" v-animation="animationConfig()"></div>
         <div class="w-style-content-2 en" v-animation="animationConfig()"><p class="en-lead">Share your fashion account-wide and equip it per character. Fashion and Beauty now in one system.</p><p class="en-p">- Search and preview items, even ones you don't own<br />- Add items to your Cart and buy them all at once<br />- Save and apply looks with Presets</p><p class="en-note">*Content and layouts may change with the update.</p></div>
+        <a class="w-style-patch-note" :href="patchNoteUrl" target="_blank" rel="noopener">View Patch Notes</a>
       </section>
     `,
   });

@@ -18,12 +18,16 @@
   transform: translateY(-4px) scale(1.03);
   filter: brightness(1.08) drop-shadow(0 6px 14px rgba(0, 0, 0, 0.35));
 }
-@media (max-width: 767px) {
-  /* mobile view renders at a 720px layout width and is scaled down to the phone */
+/* Part 1 has no separate mobile layout: phones show the 1760px PC layout fitted to the screen
+   (meta viewport width=1760), so the banner is enlarged to stay readable */
+@media (hover: none) and (pointer: coarse) {
+  html {
+    overflow-x: hidden;
+  }
   .floating-banner {
     top: auto;
-    right: 16px;
-    bottom: 150px;
-    width: 150px;
+    right: 40px;
+    bottom: 360px;
+    width: 420px;
   }
 }

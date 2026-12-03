@@ -306,3 +306,17 @@ h2.w-system-title .en-label {
 .w-map-slide.w-map-map-4 p:nth-of-type(4) {
   top: 810px;
 }
+
+/* normal monsters: per-monster text width so the English lines stay clear of the artwork */
+.w-characters-content .w-characters-normal-1 p.w-characters-desc { width: 545px; }
+.w-characters-content .w-characters-normal-2 p.w-characters-desc { width: 460px; }
+.w-characters-content .w-characters-normal-3 p.w-characters-desc { width: 550px; }
+.w-characters-content .w-characters-normal-4 p.w-characters-desc { width: 490px; }
+.w-characters-content .w-characters-normal-5 p.w-characters-desc { width: 545px; }
+.w-characters-content .w-characters-normal-6 p.w-characters-desc { width: 515px; }
+.w-characters-content .w-characters-normal-7 p.w-characters-desc { width: 480px; }
+.w-characters-content .w-characters-normal-8 p.w-characters-desc { width: 470px; }
+/* bosses: same idea, text column narrowed to the space left of each boss artwork */
+.w-characters-content .w-characters-boss-1 p.w-characters-desc { width: 530px; }
+.w-characters-content .w-characters-boss-2 p.w-characters-desc { width: 530px; }
+.w-characters-content .w-characters-boss-3 p.w-characters-desc { width: 385px; }

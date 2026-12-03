@@ -101,7 +101,6 @@
       var element = this.$refs.swiperRef;
       this.swiper = new Swiper(element, {
         slidesPerView: "auto",
-        mousewheel: { enabled: true, releaseOnEdges: true },
         centeredSlides: true,
         pagination: { el: element.querySelector(".swiper-pagination"), clickable: true },
         navigation: {

@@ -120,7 +120,7 @@
 /* =============================== SCENARIO ============================== */
 #m-scenario {
   position: relative;
-  background: url(../images/web/scenario/scenario.webp) 78% 0 / auto 100% no-repeat;
+  background: url(../images/web/scenario/scenario.webp) 78% -64px / auto calc(100% + 64px) no-repeat; /* skip the pale band left for the PC menu bar */
   padding-bottom: 110px;
 }
 #m-scenario .m-sec-title {

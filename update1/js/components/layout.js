@@ -105,8 +105,8 @@
     template: `<section class="scroll-snap" data-scroll-snap v-snap><slot></slot></section>`,
   });
 
-  Vue.component("LayoutWrap", {
-    name: "LayoutWrap",
+  Vue.component("WebLayoutWrap", {
+    name: "WebLayoutWrap",
     data: function () {
       return { soundState: false, soundPrevState: false, scrollLeft: 0 };
     },
@@ -168,5 +168,35 @@
         <audio ref="bgm" src="media/bgm.mp3" loop preload="none" @play="soundState = true" @pause="soundState = false"></audio>
       </div>
     `,
+  });
+
+  /* ============================== MOBILE ============================== */
+  Vue.component("MobileLayoutWrap", {
+    name: "MobileLayoutWrap",
+    data: function () {
+      return { homeUrl: global.linkConfig.home };
+    },
+    template: `
+      <div class="m-layout-wrap">
+        <header id="m-header">
+          <a class="m-header-home text-hidden" :href="homeUrl">Home</a>
+        </header>
+        <mobile-main-view></mobile-main-view>
+      </div>
+    `,
+  });
+
+  /* ============================ ROOT WRAPPER =========================== */
+  // Renders the layout matching the screen (desktop / mobile), same as Part 2
+  Vue.component("LayoutWrap", {
+    name: "LayoutWrap",
+    computed: {
+      isWeb: function () {
+        return global.layoutStore.screen !== global.screenConfig.SCREEN_MOBILE;
+      },
+    },
+    render: function (h) {
+      return h(this.isWeb ? "WebLayoutWrap" : "MobileLayoutWrap");
+    },
   });
 })(window);

@@ -603,3 +603,13 @@
   color: #fff;
   text-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
 }
+
+/* new English logo (SHINING + "From the Soul" in one image) */
+#m-intro .m-intro-title::before {
+  background: url(../images/web/intro/title-en.webp) center 0 / 500px auto no-repeat;
+  -webkit-mask: none;
+  mask: none;
+}
+#m-intro .m-intro-title .en-sub {
+  display: none;
+}

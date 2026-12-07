@@ -555,3 +555,25 @@ body {
   height: 84px;
   font-size: 28px;
 }
+
+/* ----- new English logo (SHINING + "On Stage" in one image, 2026-12-07) ----- */
+#w-intro h2.w-intro-title.en::before {
+  background: url(../images/web/intro/title-en.webp) 446px 362px / 900px auto no-repeat;
+  -webkit-mask: none;
+  mask: none;
+}
+#m-intro h2.m-intro-title.en::before {
+  background: url(../images/web/intro/title-en.webp) 80px 518px / 560px auto no-repeat;
+  -webkit-mask: none;
+  mask: none;
+}
+#w-header .w-header-scroll-area .w-header-logo.en::before {
+  background: url(../images/web/intro/title-en.webp) center / 152px auto no-repeat;
+  -webkit-mask: none;
+  mask: none;
+}
+#w-intro h2.w-intro-title .en-sub,
+#m-intro h2.m-intro-title .en-sub,
+#w-header .w-header-logo .en-sub {
+  display: none;
+}

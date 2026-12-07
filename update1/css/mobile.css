@@ -606,7 +606,7 @@
 
 /* new English logo (SHINING + "From the Soul" in one image) */
 #m-intro .m-intro-title::before {
-  background: url(../images/web/intro/title-en.webp) center 0 / 500px auto no-repeat;
+  background: url(../images/web/intro/title-en.webp?v=2) center 0 / 500px auto no-repeat;
   -webkit-mask: none;
   mask: none;
 }

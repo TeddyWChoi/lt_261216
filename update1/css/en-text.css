@@ -323,12 +323,12 @@ h2.w-system-title .en-label {
 
 /* ----- new English logo (SHINING + "From the Soul" in one image, 2026-12-07) ----- */
 #w-intro h2.w-intro-title.en::before {
-  background: url(../images/web/intro/title-en.webp) 11px 9px / 680px auto no-repeat;
+  background: url(../images/web/intro/title-en.webp?v=2) 11px 9px / 680px auto no-repeat;
   -webkit-mask: none;
   mask: none;
 }
 #w-header .w-header-scroll-area .w-header-logo.en::before {
-  background: url(../images/web/intro/title-en.webp) center / 157px auto no-repeat;
+  background: url(../images/web/intro/title-en.webp?v=2) center / 157px auto no-repeat;
   -webkit-mask: none;
   mask: none;
 }

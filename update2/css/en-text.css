@@ -558,17 +558,17 @@ body {
 
 /* ----- new English logo (SHINING + "On Stage" in one image, 2026-12-07) ----- */
 #w-intro h2.w-intro-title.en::before {
-  background: url(../images/web/intro/title-en.webp) 446px 362px / 900px auto no-repeat;
+  background: url(../images/web/intro/title-en.webp?v=2) 491px 380px / 810px auto no-repeat; /* 1:1, no upscaling */
   -webkit-mask: none;
   mask: none;
 }
 #m-intro h2.m-intro-title.en::before {
-  background: url(../images/web/intro/title-en.webp) 80px 518px / 560px auto no-repeat;
+  background: url(../images/web/intro/title-en.webp?v=2) 80px 518px / 560px auto no-repeat;
   -webkit-mask: none;
   mask: none;
 }
 #w-header .w-header-scroll-area .w-header-logo.en::before {
-  background: url(../images/web/intro/title-en.webp) center / 152px auto no-repeat;
+  background: url(../images/web/intro/title-en.webp?v=2) center / 152px auto no-repeat;
   -webkit-mask: none;
   mask: none;
 }
